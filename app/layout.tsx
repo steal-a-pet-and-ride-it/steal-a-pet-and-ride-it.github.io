@@ -10,6 +10,7 @@ import { themes } from "@/config/themes";
 import { enabledLegalPages, visibleCorePages } from "@/content/registry";
 import { fontFaceCss } from "@/lib/fonts";
 import { rootMetadata } from "@/lib/seo";
+import { ManualAdsterra } from "@/components/integrations/manual-adsterra";
 import "./globals.css";
 import "./fixed-template-responsive.css";
 import "./adsterra.css";
@@ -48,6 +49,7 @@ export default function RootLayout({ children }: Readonly<{ children: ReactNode 
         <a href="#main-content" className="skip-link">Skip to content</a>
         <SiteHeader links={navLinks} />
         <div id="main-content">{children}</div>
+        <ManualAdsterra />
         <SiteFooter coreLinks={navLinks} legalLinks={legalLinks} />
         <AdsterraManager />
       </body>
